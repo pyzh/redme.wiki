@@ -32,9 +32,9 @@
 ### 涉及，只作科普，没有教学内容的
  1. Lua
  2. PostScript
- 3. ML
+ 3. Coq
  4. miniKanren
- 5. F# / OCaml
+ 5. F# / OCaml / ML
  6. Logo
  7. COBOL
  8. FORTRAN
@@ -48,6 +48,7 @@
  16. R
  17. Verilog/VHDL
  18. Processing
+ 19. 易语言
 
 ### 涉及，且广为人知的，作为主要批判对象的
 
