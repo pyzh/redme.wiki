@@ -8,7 +8,7 @@
  3. TypeScript/ActionScript
  3. Kdb+/q
  4. Kotlin
- 5. JavaScript
+ 5. JavaScript/CoffeeScript
  6. .Net Core
 
 ### 涉及，且有教学内容的，但不是重点
