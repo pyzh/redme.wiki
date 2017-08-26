@@ -49,6 +49,8 @@
  17. Verilog/VHDL
  18. Processing
  19. 易语言
+ 20. Groovy/Gradle
+ 21. Scratch
 
 ### 涉及，且广为人知的，作为主要批判对象的
 
