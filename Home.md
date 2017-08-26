@@ -17,11 +17,11 @@
  
 
 ### 涉及，且作为重点教学的
- 1. Python3
+ 1. Python3/Python2
  2. Erlang
  3. TypeScript/ActionScript
  3. Kdb+/q
- 4. Python2
+ 4. Kotlin
  5. JavaScript
  6. .Net Core
 
@@ -35,7 +35,7 @@
  7. Dyalog APL
  8. J
  9. .NET/C#
- 10. Kotlin
+ 10. Scala
  11. Wolfram / Mathematica
  12. AutoHotKey
  13. Bash shell
